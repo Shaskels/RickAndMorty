@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">RickAndMorty</string>
+    <string name="characters">Characters</string>
+    <string name="character">Character</string>
+    <string name="filters">Filters</string>
+    <string name="open_search_field">Open search field</string>
+    <string name="close_search_field">Close search field</string>
+    <string name="navigate_back">Navigate back</string>
+    <string name="character_name">Name: </string>
+    <string name="character_gender">Gender: </string>
+    <string name="character_status">Status: </string>
+    <string name="character_species">Species: </string>
+    <string name="character_type">Type: </string>
+    <string name="character_location">Location: </string>
+    <string name="character_origin">Origin: </string>
+    <string name="error_title">Error</string>
+    <string name="error_message">Something went wrong</string>
+    <string name="error_retry">Retry</string>
+    <string name="failed_to_load">Failed to load</string>
+    <string name="filter_characters">Filter characters</string>
+    <string name="no_such_characters">No such characters</string>
+    <string name="apply">Apply</string>
+    <string name="reset">Reset</string>
+</resources>

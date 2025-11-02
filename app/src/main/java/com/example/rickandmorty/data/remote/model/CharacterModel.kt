@@ -1,0 +1,18 @@
+package com.example.rickandmorty.data.remote.model
+
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class CharacterModel(
+    val id: Int,
+    val name: String,
+    val status: String,
+    val species: String,
+    val type: String,
+    val gender: String,
+    val image: String,
+    val origin: OriginModel,
+    val location: LocationModel,
+    val episode: List<String>,
+    val url: String,
+)
